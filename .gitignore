@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Research datasets and generated artifacts
+datasets/
+processed/
+models/
+results/
+
+# Model and data files
+*.keras
+*.h5
+*.joblib
+*.npy
+*.npz
+*.parquet
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
