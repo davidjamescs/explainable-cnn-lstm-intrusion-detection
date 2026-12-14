@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it using the metadata below."
+title: "Explainable CNN-LSTM Intrusion Detection in IoT and Enterprise Networks"
+authors:
+  - family-names: James
+    given-names: David
+type: software
+url: "https://github.com/davidjamescs/explainable-cnn-lstm-intrusion-detection"
+abstract: >
+  Research implementation of an explainable CNN-LSTM intrusion detection
+  framework combining SHAP and LIME explanations, explanation stability
+  analysis, and cross-dataset evaluation for IoT and enterprise networks.
